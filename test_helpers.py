@@ -1,9 +1,3 @@
-"""
-test_helpers.py - Lab 4 Automated Unit Testing
-Tests for the supplied helpers.py. Do not modify helpers.py.
-Run: python -m pytest -v
-"""
-
 from datetime import date
 import pytest
 
