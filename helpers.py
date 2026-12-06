@@ -1,13 +1,3 @@
-"""
-helpers.py — a small library of helper functions used as the target for
-Lab 2 (Automated Unit Testing). Students do not modify this file; they
-write tests against it in test_helpers.py.
-
-Three families of functions, matching the lab slides:
-  - String formatters: format_currency, truncate_title, slugify
-  - Date calculators:   days_between, is_business_day, add_days
-  - Input validators:   is_valid_email, is_valid_priority
-"""
 
 import re
 from datetime import date, timedelta
