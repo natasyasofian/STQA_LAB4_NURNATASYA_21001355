@@ -1,0 +1,73 @@
+[1m============================= test session starts ==============================[0m
+platform linux -- Python 3.13.5, pytest-9.0.2, pluggy-1.6.0 -- /opt/pyvenv/bin/python
+cachedir: .pytest_cache
+metadata: {'Python': '3.13.5', 'Platform': 'Linux-6.18.64-x86_64-with-glibc2.41', 'Packages': {'pytest': '9.0.2', 'pluggy': '1.6.0'}, 'Plugins': {'anyio': '4.13.0', 'ddtrace': '4.4.0', 'Faker': '40.1.2', 'asyncio': '1.3.0', 'cov': '7.0.0', 'json-report': '1.5.0', 'metadata': '3.1.1'}, 'PLATFORM': 'linux/amd64', 'CI': 'true'}
+rootdir: /mnt/data/Lab4_Complete_Solution
+configfile: pytest.ini
+testpaths: .
+plugins: anyio-4.13.0, ddtrace-4.4.0, Faker-40.1.2, asyncio-1.3.0, cov-7.0.0, json-report-1.5.0, metadata-3.1.1
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=None, asyncio_default_test_loop_scope=function
+[1mcollecting ... [0mcollected 50 items
+
+test_helpers.py::TestFormatCurrency::test_zero_amount [32mPASSED[0m[32m             [  2%][0m
+test_helpers.py::TestFormatCurrency::test_positive_amount [32mPASSED[0m[32m         [  4%][0m
+test_helpers.py::TestFormatCurrency::test_negative_amount [32mPASSED[0m[32m         [  6%][0m
+test_helpers.py::TestFormatCurrency::test_large_amount_uses_thousands_separator [32mPASSED[0m[32m [  8%][0m
+test_helpers.py::TestFormatCurrency::test_decimal_rounding [32mPASSED[0m[32m        [ 10%][0m
+test_helpers.py::TestFormatCurrency::test_rejects_text [32mPASSED[0m[32m            [ 12%][0m
+test_helpers.py::TestFormatCurrency::test_rejects_none [32mPASSED[0m[32m            [ 14%][0m
+test_helpers.py::TestTruncateTitle::test_title_shorter_than_limit [32mPASSED[0m[32m [ 16%][0m
+test_helpers.py::TestTruncateTitle::test_title_exactly_at_limit [32mPASSED[0m[32m   [ 18%][0m
+test_helpers.py::TestTruncateTitle::test_title_one_character_over_limit [32mPASSED[0m[32m [ 20%][0m
+test_helpers.py::TestTruncateTitle::test_empty_title [32mPASSED[0m[32m              [ 22%][0m
+test_helpers.py::TestTruncateTitle::test_small_limit [32mPASSED[0m[32m              [ 24%][0m
+test_helpers.py::TestTruncateTitle::test_rejects_non_string [32mPASSED[0m[32m       [ 26%][0m
+test_helpers.py::TestSlugify::test_converts_spaces_to_hyphens [32mPASSED[0m[32m     [ 28%][0m
+test_helpers.py::TestSlugify::test_converts_special_characters [32mPASSED[0m[32m    [ 30%][0m
+test_helpers.py::TestSlugify::test_repeated_spaces_become_one_hyphen [32mPASSED[0m[32m [ 32%][0m
+test_helpers.py::TestSlugify::test_strips_leading_and_trailing_spaces [32mPASSED[0m[32m [ 34%][0m
+test_helpers.py::TestSlugify::test_empty_string [32mPASSED[0m[32m                   [ 36%][0m
+test_helpers.py::TestSlugify::test_rejects_non_string [32mPASSED[0m[32m             [ 38%][0m
+test_helpers.py::TestDaysBetween::test_same_date [32mPASSED[0m[32m                  [ 40%][0m
+test_helpers.py::TestDaysBetween::test_later_date [32mPASSED[0m[32m                 [ 42%][0m
+test_helpers.py::TestDaysBetween::test_reversed_order_returns_negative [32mPASSED[0m[32m [ 44%][0m
+test_helpers.py::TestDaysBetween::test_across_year_boundary [32mPASSED[0m[32m       [ 46%][0m
+test_helpers.py::TestIsBusinessDay::test_weekday_and_weekend[day0-True] [32mPASSED[0m[32m [ 48%][0m
+test_helpers.py::TestIsBusinessDay::test_weekday_and_weekend[day1-True] [32mPASSED[0m[32m [ 50%][0m
+test_helpers.py::TestIsBusinessDay::test_weekday_and_weekend[day2-False] [32mPASSED[0m[32m [ 52%][0m
+test_helpers.py::TestIsBusinessDay::test_weekday_and_weekend[day3-False] [32mPASSED[0m[32m [ 54%][0m
+test_helpers.py::TestAddDays::test_add_positive_days [32mPASSED[0m[32m              [ 56%][0m
+test_helpers.py::TestAddDays::test_add_negative_days [32mPASSED[0m[32m              [ 58%][0m
+test_helpers.py::TestAddDays::test_cross_month_end [32mPASSED[0m[32m                [ 60%][0m
+test_helpers.py::TestAddDays::test_leap_day [32mPASSED[0m[32m                       [ 62%][0m
+test_helpers.py::TestIsValidEmail::test_email_validation[student@example.com-True] [32mPASSED[0m[32m [ 64%][0m
+test_helpers.py::TestIsValidEmail::test_email_validation[name.surname@utp.edu.my-True] [32mPASSED[0m[32m [ 66%][0m
+test_helpers.py::TestIsValidEmail::test_email_validation[student.example.com-False] [32mPASSED[0m[32m [ 68%][0m
+test_helpers.py::TestIsValidEmail::test_email_validation[student@-False] [32mPASSED[0m[32m [ 70%][0m
+test_helpers.py::TestIsValidEmail::test_email_validation[-False] [32mPASSED[0m[32m  [ 72%][0m
+test_helpers.py::TestIsValidEmail::test_email_validation[None-False] [32mPASSED[0m[32m [ 74%][0m
+test_helpers.py::TestIsValidEmail::test_email_validation[two@@example.com-False] [32mPASSED[0m[32m [ 76%][0m
+test_helpers.py::TestIsValidEmail::test_email_validation[student name@example.com-False] [32mPASSED[0m[32m [ 78%][0m
+test_helpers.py::TestIsValidPriority::test_priority_validation[1-True] [32mPASSED[0m[32m [ 80%][0m
+test_helpers.py::TestIsValidPriority::test_priority_validation[2-True] [32mPASSED[0m[32m [ 82%][0m
+test_helpers.py::TestIsValidPriority::test_priority_validation[3-True] [32mPASSED[0m[32m [ 84%][0m
+test_helpers.py::TestIsValidPriority::test_priority_validation[4-True] [32mPASSED[0m[32m [ 86%][0m
+test_helpers.py::TestIsValidPriority::test_priority_validation[5-True] [32mPASSED[0m[32m [ 88%][0m
+test_helpers.py::TestIsValidPriority::test_priority_validation[0-False] [32mPASSED[0m[32m [ 90%][0m
+test_helpers.py::TestIsValidPriority::test_priority_validation[-1-False] [32mPASSED[0m[32m [ 92%][0m
+test_helpers.py::TestIsValidPriority::test_priority_validation[6-False] [32mPASSED[0m[32m [ 94%][0m
+test_helpers.py::TestIsValidPriority::test_priority_validation[2.5-False] [32mPASSED[0m[32m [ 96%][0m
+test_helpers.py::TestIsValidPriority::test_priority_validation[3-False] [32mPASSED[0m[32m [ 98%][0m
+test_helpers.py::TestIsValidPriority::test_priority_validation[True-False] [32mPASSED[0m[32m [100%][0m
+
+[32m============================== [32m[1m50 passed[0m[32m in 0.12s[0m[32m ==============================[0m
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
